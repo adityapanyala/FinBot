@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f16a1a" />
+    <meta name="description" content="FinBot - Your personal financial advisor for India. Get AI-powered advice on investments, taxes, insurance, and wealth planning tailored for Indian markets." />
+    <meta name="keywords" content="financial advisor, India, personal finance, investment, tax planning, PPF, ELSS, mutual funds, insurance, retirement planning" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://finbot-india.com/" />
+    <meta property="og:title" content="FinBot India - Personal Financial Advisor" />
+    <meta property="og:description" content="AI-powered financial advice for Indian markets. From PPF to ELSS, tax planning to retirement - get personalized guidance." />
+    <meta property="og:image" content="%PUBLIC_URL%/social-preview.png" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://finbot-india.com/" />
+    <meta property="twitter:title" content="FinBot India - Personal Financial Advisor" />
+    <meta property="twitter:description" content="AI-powered financial advice for Indian markets. From PPF to ELSS, tax planning to retirement - get personalized guidance." />
+    <meta property="twitter:image" content="%PUBLIC_URL%/social-preview.png" />
+
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+    
+    <!-- Preconnect to external domains for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "FinBot India",
+      "description": "AI-powered personal financial advisor for Indian markets",
+      "url": "https://finbot-india.com",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Any",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR"
+      },
+      "featureList": [
+        "Indian tax planning",
+        "Investment advice",
+        "Retirement planning",
+        "Insurance guidance",
+        "PPF and ELSS optimization"
+      ]
+    }
+    </script>
+    
+    <title>FinBot India - Personal Financial Advisor | AI-Powered Investment & Tax Planning</title>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+    
+    <!-- Performance optimization -->
+    <script>
+      // Preload critical resources
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js');
+        });
+      }
+    </script>
+  </body>
+</html>
